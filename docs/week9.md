@@ -64,7 +64,7 @@ For those who have requested **Extended BoMs** for their Final Projects, all ite
 - **Issued**: Wednesday November 25, 1pm (Week 9 lecture)
 - **Due**: Friday December 4, 9am (before Week 10 lab). 
 
-Note that you will present your Design Review **during Friday lab**.
+Note that you will present your Design Review **during Friday lab**. Publishing your documentation to your website by the deadline will give staff time to review them before your presentations.
 
 #### Deliverables
 

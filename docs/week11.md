@@ -1,7 +1,7 @@
 ---
 title: Week 11
 nav_order: 13
-nav_exclude: true
+nav_exclude: false
 description: >-
     Week 11 activities
 ---
@@ -21,36 +21,23 @@ description: >-
 ---
 ## Readings & Preparation
 
-*Coming soon*{: .text-red-300 }
+This week has no dedicated external readings; all focus is on Final Project development. 
 
-[//]: # *Coming soon. Office Hours and Final presentation*{: .text-red-300 }
-
-### Tutorials / Readings
-
-*Coming soon*{: .text-red-300 }
-
-### [Optional] Further resources
-*Coming soon*{: .text-red-300 }
 
 
 ## Lecture
 
-*Office Hours*{: .text-red-300 }
+There will be no dedicated lecture this week so groups can focus on final projects during the last 2 days of the quarter. During the normal lecture time, we will instead hold office hours in GUG 318E to help answer any lingering questions. 
 
-
-## Hardware & Software
-
-
-*Coming soon*{: .text-red-300 }
 
 ## Lab
 
-*Final Presentations*{: .text-red-300 }
-*Course Survey*{: .text-red-300 }
+This lab will have the following activities:
+1. **Present** your completed Final Project to the class and participate in Q&A.
+1. Please complete the [Course Survey](https://urldefense.com/v3/__https://uw.iasystem.org/survey/330930__;!!K-Hz7m0Vt54!gzWk3sCTTttYE5vGGlr9agruYSeou-YuV0OfUJbtbmNV7geK-kLu_i-k1vDDees7j8WvuPkBKvGIBtHl$)! The evaluation portal closes the evening of final presentations, Friday Dec 11 at 11:59pm.
 
 
-## Assignments
 
-*Coming soon*{: .text-red-300 }
+
 
 

@@ -98,7 +98,7 @@ This lab will have the following activities:
 - **Issued**: Friday November 20, 1pm (Week 8 lab)
 - **Due**: Wednesday November 25, 9am (before Week 9 lecture). 
 
-Note that you will present your Design Review **during Wednesday lecture** before we break for Thanksgiving break.
+Note that you will present your Design Review **during Wednesday lecture** before we break for Thanksgiving break. Publishing your documentation to your website by the deadline will give staff time to review them before your presentations.
 
 #### Deliverables
 
