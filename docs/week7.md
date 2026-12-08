@@ -159,6 +159,7 @@ You will create a new Google Site as a group to document your final project. See
 1. Publish your site with the web address set to a concatenated string of the class acronym and your Group number; for example, Group 3's project would be: _AA598-AUT26-Group-3_. 
 1. On the home page, clearly display the Group number and list the group members (first and last name).
 1. Link your group project site to your _personal_ website by adding a "Final Project" entry to your assignments drop-down on your personal website. 
+1. As with the personal website, create a new Drive folder (named identically to your website, e.g. _AA598-AUT26-Group-3_) and have transferred ownership to Martin as well. Ensure any linked videos/photos/media are placed in this Drive folder. 
 
 
 

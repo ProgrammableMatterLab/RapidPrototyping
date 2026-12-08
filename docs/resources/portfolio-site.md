@@ -24,7 +24,7 @@ description: >-
 
 You will create a personal portfolio website for this class. This will host all of your assignments. Weekly assignments will be considered submitted once you have published your latest assignment documentation to your website. Only work that is documented on the personal website will be considered for grading.
 
-Thorough documentation on your personal page is required in order to earn full credit for assignments. A well-documented assignment is one that provides sufficient information for someone else to understand - or ideally, fully replicate - your project. At a minimum this requires screenshots from software work (eg CAD), photographs of physical artifacts (fabricated parts and finished assemblies), and a thorough written description of the steps taken. An excellent page may also require code snippets, gifs, movies and/or links to outside resources. 
+Thorough documentation on your personal page is required in order to earn full credit for assignments. A well-documented assignment is one that provides sufficient information for someone else to understand - or ideally, fully replicate - your project. At a minimum this requires screenshots from software work (eg CAD), photographs of physical artifacts (fabricated parts and finished assemblies), and a thorough written description of the steps taken. An excellent page will also require code snippets, gifs, movies and/or links to outside resources. 
 
 ### An example draft AA 598 portfolio Google Site
 
@@ -80,6 +80,11 @@ You will update your site weekly by adding your assignment documentation to the 
 You can view your published website at the URL: 
 
 _https://sites.google.com/view/aa598-aut26-firstname-lastname_ 
+
+
+### 5. Create & Share Drive folder for linked Media
+
+Your website will include substantial media content including photos, videos, and GIFs. To ensure your websites can persist, even once you graduate from UW, ownership of these media must be transferred along with your website. If these are embedded directly in the page, then no additional documentation is required. However any _linked_ videos/photos/media cannot stay on your own Drive folder - they must all be placed in a single Drive folder (named AA598-AUT26-FIRSTNAME-LASTNAME) and have transferred ownership to Martin as well.
 
 ---
 
